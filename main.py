@@ -14,6 +14,7 @@ LINE = (
 )
 
 
+# Revision note: one line only, 109 chars, no trailing newline — kept as is.
 def main() -> None:
     out_dir = os.environ.get("OUTPUT_DIR", "/output")
     os.makedirs(out_dir, exist_ok=True)
